@@ -26,13 +26,13 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
-- Failing/passing local runs: [commands, outcomes and saved log paths]
-- Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
-- CI diagnosis: [event, runner, job, failed step and useful log message]
-- Cause and implementation fix: [explain what changed and why]
+- Requirement and retained test: R1   Test = ("subtract", "10", "5"), 10-5
+- Expected result and actual failure: Expected result = OK5 ("OK", 5.0, "") Actual Failure = NotImplementedError
+- Before/fix commits: Before = 393b5c619c7165fa154ad96554b980544073de43     After = a0f9112e9d141459db383ba80653f98246c7d946
+- Failing/passing local runs: Failing = (Command = python3 -m pytest -v   Outcome = 1 failure, 6 passes, NotImplementedError       Log saved in local-before.txt) After Passing (Command = python3 -m pytest -v    Outcome = 7 passes (All passed)     Log saved in local-after.txt)
+- Failing/passing CI runs: Both CI runs saved in evidence/ , failing = ci-before.png, passing = ci.after.png
+- CI diagnosis: Event = push  Runner = yaml version 2.338.2   Job = tests    Failed step = run the tests     Useful Log Message = FAILED test_batch_calculator.py::test_subtract - NotImplementedError: Complete process_calculation for the coursework
+- Cause and implementation fix: Failure caused due to process_calculation in batch_calcultor.py not being implemented. Fixed by implementing functionality into batch_calcuation.py so that it can pass the test
 
 ## 3. Repeatable checks and local hook
 
