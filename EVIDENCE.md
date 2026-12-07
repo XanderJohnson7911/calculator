@@ -18,8 +18,8 @@ submit the final CI run as a separate PDF or screenshot.
 
 - Starting commit: f0c2d7acaf41d14ecc51fac25ffe69157cd33fe7
 - Reused lab files, tests and examples: calculator.py test_calculator.py check.sh, ci.yml
-- Feature branch and PR: coursework, PR PENDING
-- Self-review: Pending Step 4
+- Feature branch and PR: coursework, feature branch = coursework_tests, pull request link = https://github.com/XanderJohnson7911/calculator/pull/7  pull request is saved as an image : pull_request.png
+- Self-review: In pull request description, the why on tests could have been more clear. Example test could have been provided in the description to give an idea of what a test added was
 
 ## 2. Test failure, diagnosis and fix
 
@@ -33,6 +33,10 @@ missing feature is acceptable; retain the test in the final suite.
 - Failing/passing CI runs: Both CI runs saved in evidence/ , failing = ci-before.png, passing = ci.after.png
 - CI diagnosis: Event = push  Runner = yaml version 2.338.2   Job = tests    Failed step = run the tests     Useful Log Message = FAILED test_batch_calculator.py::test_subtract - NotImplementedError: Complete process_calculation for the coursework
 - Cause and implementation fix: Failure caused due to process_calculation in batch_calcultor.py not being implemented. Fixed by implementing functionality into batch_calcuation.py so that it can pass the test
+
+- R4 -> Summary and one error explained
+- Summary - 4 calculations passed, 4 calculations failed. The 4 calculations failed due to errors in given calculations, like invalid operators. Correct error outputs were produced after an error occured and batch_calculator.py continued to run after these errors, showing they did not break the program
+- One error explained - One error was due to an attempt to divide 9 by 0, which is impossible. A DIVISION_BY_ZERO error was produced 
 
 ## 3. Repeatable checks and local hook
 
@@ -50,7 +54,7 @@ commit attempt has no new commit hash; identify its base commit and changes.
 - Native normal/mixed runs: [commands and saved output/diagnostic paths]
 - Container build/run commands and image tag: [README reference or commands]
 - Input/output transfer: [how files enter and leave the container]
-- Mixed-run interpretation: [summary, one error and later successful records]
+- Mixed-run interpretation: Summary - 4 calculations passed, 4 calculations failed. The 4 calculations failed due to errors in given calculations, like invalid operators.  One error explained - One error was due to an attempt to divide 9 by 0, which is impossible. A DIVISION_BY_ZERO error was produced [summary, one error and later successful records]
 - Python version and Docker environment: [what you used]
 
 ## 5. Container checks in CI during development
