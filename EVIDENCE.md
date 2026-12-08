@@ -17,7 +17,7 @@ submit the final CI run as a separate PDF or screenshot.
 ## 1. Starting point and Git review
 
 - Starting commit: f0c2d7acaf41d14ecc51fac25ffe69157cd33fe7
-- Reused lab files, tests and examples: calculator.py test_calculator.py check.sh, ci.yml
+- Reused lab files, tests and examples: calculator.py test_calculator.py ci.yml
 - Feature branch and PR: coursework, feature branch = coursework_tests, pull request link = https://github.com/XanderJohnson7911/calculator/pull/7  pull request is saved as an image : pull_request.png
 - Self-review: In pull request description, the why on tests could have been more clear. Example test could have been provided in the description to give an idea of what a test added was
 
