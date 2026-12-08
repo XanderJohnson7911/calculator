@@ -40,7 +40,7 @@ missing feature is acceptable; retain the test in the final suite.
 
 ## 3. Repeatable checks and local hook
 
-- Common check script: [path and invocation used locally and in CI]
+- Common check script: The check script is stored in scripts/check.sh  Run using ./check.sh inside the scripts directory[path and invocation used locally and in CI]
 - Prerequisites and hook installation: [commands or README reference]
 - Blocked commit attempt: [short transcript, base commit and working-tree state]
 - Permitted commit after the fix: [short transcript and resulting hash]
