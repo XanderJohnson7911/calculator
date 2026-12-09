@@ -41,7 +41,7 @@ missing feature is acceptable; retain the test in the final suite.
 ## 3. Repeatable checks and local hook
 
 - Common check script: The check script is stored in scripts/check.sh  Run using ./scripts/check.sh in the main calculator directory. Same command used in CI
-- Prerequisites and hook installation: [commands or README reference]
+- Prerequisites and hook installation: Reference README.md for hook installation instructions
 - Blocked commit attempt: [short transcript, base commit and working-tree state]
 - Permitted commit after the fix: [short transcript and resulting hash]
 - Hook limitations and independent CI checks: [your explanation]

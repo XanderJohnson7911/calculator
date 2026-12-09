@@ -2,7 +2,7 @@ import pytest
 from batch_calculator import process_calculation
 
 def test_add():
-	assert process_calculation("add", "4", "18") == ("OK", 25.0, "")
+	assert process_calculation("add", "7", "18") == ("OK", 25.0, "")
 def test_subtract():
 	assert process_calculation("subtract","10","5") == ("OK", 5.0, "")
 def test_multiply():

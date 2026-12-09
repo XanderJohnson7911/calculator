@@ -11,3 +11,11 @@ Reused Lab Files
 calculator.py
 test_calculator.py
 ci.yml
+
+Hook Installation Instructions
+- In the calculator directory run the following commands
+cd .git/hooks
+nano pre-commit
+- Then inside of this pre-commit folder, type the following
+./scripts/check.sh
+- The hook file is now set up, exit nano by doing Ctrl O, Enter, Ctrl X. Return to the calculator folder by running 'cd ..' twice
