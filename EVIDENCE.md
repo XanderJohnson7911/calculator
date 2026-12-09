@@ -42,9 +42,9 @@ missing feature is acceptable; retain the test in the final suite.
 
 - Common check script: The check script is stored in scripts/check.sh  Run using ./scripts/check.sh in the main calculator directory. Same command used in CI
 - Prerequisites and hook installation: Reference README.md for hook installation instructions
-- Blocked commit attempt: [short transcript, base commit and working-tree state]
+- Blocked commit attempt: Changed test_subtract in test_batch_calculator to ("subtract", "5", "5") == ("OK", 5.0, ""), meaning 5-5=5. This will cause the test to fail and the commit to be rejected. Base Commit = 14c1aa89962992a54dfe2a2bedcb450a7bb80204
 - Permitted commit after the fix: [short transcript and resulting hash]
-- Hook limitations and independent CI checks: [your explanation]
+- Hook limitations and independent CI checks: The hook can prevent errors from being committed and causing further damage. The limitation to this is that it won't be able to predict any errors that occur when pushing the commit to github. If the branch on github is a few commits ahead of the pushed commit, errors could occur when changes conflict. This is why we still need the ci.yml workflow to catch these errors
 
 The hook may use the same failure case as section 2 or another case. A blocked
 commit attempt has no new commit hash; identify its base commit and changes.
