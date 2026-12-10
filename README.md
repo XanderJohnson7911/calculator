@@ -17,6 +17,7 @@ The program will then print
 "Result : " then the answer
 
 Testing
+
 We can run a test program called check.sh to test the calculator
 It will run 5 tests, testing each of the add, sub, multiply and divide
 functions, then testing adding with negative numbers.
