@@ -51,7 +51,6 @@ jobs:
           podman save --format docker-archive --output calculator-image,tar "$IMAGE"
           sha256sum calculator-source.zip calculator-image.tar > SHA256SUMS
 
-       # Upload checksums last . The watcher waits until all assets exist and match .
       - name: Add artefacts to the existing release
         uses: softprops / action - gh - release@v3
         with:
