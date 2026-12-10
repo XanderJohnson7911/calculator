@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  build-depoyment-artefacts:
+  build-deployment-artefacts:
     if: >-
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push'
@@ -20,7 +20,7 @@ jobs:
       - name: Check out the released commit
         uses: actions/checkout@v6
         with:
-          ref: ${{ github.event.workflow_run.head_branch }}
+          ref: ${{ github.event.workflow_run.head_sha }}
           persist-credentials: false
       - name: Validate the release version
         env:
@@ -55,10 +55,10 @@ jobs:
       - name: Add artefacts to the existing release
         uses: softprops / action - gh - release@v3
         with:
-          tag_name: $ {{ env . VERSION }}
+          tag_name: $ {{ env.VERSION }}
           files: |
-            calculator - source . zip
-            calculator - image . tar
+            calculator-source.zip
+            calculator-image.tar
             SHA256SUMS
          preserve_order: true
          fail_on_unmatched_files: true
