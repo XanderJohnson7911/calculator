@@ -43,7 +43,7 @@ missing feature is acceptable; retain the test in the final suite.
 - Common check script: The check script is stored in scripts/check.sh  Run using ./scripts/check.sh in the main calculator directory. Same command used in CI
 - Prerequisites and hook installation: Reference README.md for hook installation instructions
 - Blocked commit attempt: Changed test_subtract in test_batch_calculator to ("subtract", "5", "5") == ("OK", 5.0, ""), meaning 5-5=5. This will cause the test to fail and the commit to be rejected. Base Commit = 14c1aa89962992a54dfe2a2bedcb450a7bb80204
-- Permitted commit after the fix: [short transcript and resulting hash]
+- Permitted commit after the fix: Fixed test_subtract to produce the correct output, all tests now pass. Commit = bf6079b400b02d49567efcbc31abb7891c8b20c8
 - Hook limitations and independent CI checks: The hook can prevent errors from being committed and causing further damage. The limitation to this is that it won't be able to predict any errors that occur when pushing the commit to github. If the branch on github is a few commits ahead of the pushed commit, errors could occur when changes conflict. This is why we still need the ci.yml workflow to catch these errors
 
 The hook may use the same failure case as section 2 or another case. A blocked
@@ -55,7 +55,7 @@ commit attempt has no new commit hash; identify its base commit and changes.
 - Container build/run commands and image tag: [README reference or commands]
 - Input/output transfer: [how files enter and leave the container]
 - Mixed-run interpretation: Summary - 4 calculations passed, 4 calculations failed. The 4 calculations failed due to errors in given calculations, like invalid operators.  One error explained - One error was due to an attempt to divide 9 by 0, which is impossible. A DIVISION_BY_ZERO error was produced [summary, one error and later successful records]
-- Python version and Docker environment: [what you used]
+- Python version and Docker environment: Python Version 3.12.3 . Docker Environment - podman version 4.9.3
 
 ## 5. Container checks in CI during development
 
