@@ -55,7 +55,7 @@ commit attempt has no new commit hash; identify its base commit and changes.
 - Container build/run commands and image tag: [README reference or commands]
 - Input/output transfer: [how files enter and leave the container]
 - Mixed-run interpretation: Summary - 4 calculations passed, 4 calculations failed. The 4 calculations failed due to errors in given calculations, like invalid operators.  One error explained - One error was due to an attempt to divide 9 by 0, which is impossible. A DIVISION_BY_ZERO error was produced [summary, one error and later successful records]
-- Python version and Docker environment: Python Version 3.12.3 . Docker Environment - podman version 4.9.3
+- Python version and Docker environment: Python Version 3.12.3 . Docker Environment - podman version 4.9.3    Operating System = Linux
 
 ## 5. Container checks in CI during development
 
